@@ -8,6 +8,25 @@ JARVIS is a desktop assistant designed to make computer interaction easier throu
 
 The system integrates a JavaScript frontend with a Python backend to recognize spoken commands, execute desktop operations, retrieve system information, and provide spoken responses.
 
+
+## Project Screenshots
+
+### Main JARVIS Interface
+![JARVIS Main Interface](screenshots/jarvis-main.png)
+
+### Voice Command System
+![Voice Command](screenshots/voice-command.png)
+
+### System Monitoring
+![System Monitor](screenshots/system-monitor.png)
+
+### System Status
+![System status](screenshots/system-status.png)
+
+### Type Command System
+![Type Command](screenshots/type-command.png).
+
+
 ## Features
 
 - Voice-controlled desktop interaction
