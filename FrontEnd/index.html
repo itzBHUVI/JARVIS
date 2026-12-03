@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS | Stark Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="topbar">
+        <div class="brand">J.A.R.V.I.S</div>
+        <div class="status"><span class="dot"></span> SYSTEM ONLINE</div>
+        <div id="clock">00:00:00</div>
+    </div>
+
+    <main class="workspace">
+        <section class="side-panel">
+            <h3>SYSTEM STATUS</h3>
+            <div class="data-card"><span>CORE SYSTEM</span><strong>ONLINE</strong></div>
+            <div class="data-card"><span>AI NETWORK</span><strong>STANDBY</strong></div>
+            <div class="data-card"><span>INTERFACE</span><strong>ACTIVE</strong></div>
+            <div class="data-card"><span>SECURITY</span><strong>ENABLED</strong></div>
+        </section>
+
+        <section class="core-section">
+            <div id="three-container"></div>
+            <h1>J.A.R.V.I.S</h1>
+            <p id="message">JUST A RATHER VERY INTELLIGENT SYSTEM</p>
+            <div class="listening" id="state">AWAITING COMMAND</div>
+            <button id="activate">INITIALIZE JARVIS</button>
+            <button id="voice-button">🎙 ACTIVATE VOICE</button>
+
+<p id="voice-status">VOICE SYSTEM: STANDBY</p>
+
+<p id="voice-result">Waiting for voice input...</p>
+        </section>
+
+        
+<<section class="side-panel">
+    <h3>SYSTEM MONITOR</h3>
+
+    <div class="data-card">
+        <span>PROCESSOR USAGE</span>
+        <strong id="cpu-value">CONNECTING...</strong>
+
+        <div class="monitor-track">
+            <div id="cpu-bar" class="monitor-fill"></div>
+        </div>
+    </div>
+
+    <div class="data-card">
+        <span>MEMORY USAGE</span>
+        <strong id="ram-value">CONNECTING...</strong>
+
+        <div class="monitor-track">
+            <div id="ram-bar" class="monitor-fill"></div>
+        </div>
+    </div>
+
+    <div class="data-card">
+        <span>VISUAL ENGINE</span>
+        <strong>ONLINE</strong>
+    </div>
+
+    <div class="data-card">
+        <span>BACKEND CONNECTION</span>
+        <strong id="backend-status">CONNECTING...</strong>
+    </div>
+</section>
+
+    </main>
+
+    <section class="chat-panel">
+        <h3>J.A.R.V.I.S COMMUNICATION TERMINAL</h3>
+
+        <div id="chat-messages" class="chat-messages">
+            <div class="jarvis-message">
+                JARVIS: Communication terminal ready. Awaiting your message.
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input
+                type="text"
+                id="chat-input"
+                placeholder="Enter your message..."
+                autocomplete="off"
+            >
+
+            <button id="chat-send">SEND</button>
+        </div>
+
+        <p id="chat-status">CHAT SYSTEM: READY</p>
+    </section>
+
+    <footer>
+        <span>STARK TECHNOLOGIES</span>
+        <span>JARVIS PROTOTYPE 02</span>
+        <span>ALL SYSTEMS NOMINAL</span>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
